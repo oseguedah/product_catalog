@@ -142,8 +142,44 @@ footer {
 
 /* ── StPageFlip page elements ───────────────────── */
 .page {
+  position: relative;
   background: #ffffff;
   overflow: hidden;
+}
+
+/* ── Modal trigger button (solo en páginas con nodo modal) ── */
+.page-modal-btn {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  touch-action: none;
+  background: rgba(30, 90, 150, 0.82);
+  color: #fff;
+  border: 1px solid rgba(107, 174, 214, 0.5);
+  border-radius: 20px;
+  padding: 7px 20px;
+  font-size: 0.7rem;
+  font-family: inherit;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: background 0.2s, transform 0.15s, border-color 0.2s;
+  white-space: nowrap;
+  z-index: 5;
+  user-select: none;
+}
+
+.page-modal-btn:hover {
+  background: rgba(44, 123, 182, 0.95);
+  border-color: rgba(107, 174, 214, 0.9);
+  transform: translateX(-50%) scale(1.05);
+}
+
+.page-modal-btn:active {
+  transform: translateX(-50%) scale(0.96);
 }
 
 .page img {
