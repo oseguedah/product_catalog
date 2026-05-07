@@ -1,0 +1,49 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "lastUpdated": "2024-05-20",
+    "title": "Catálogo de Productos"
+  },
+  "items": [
+    {
+      "pageNumber": 1,
+      "content": {
+        "type": "image",
+        "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778104683/plantilla_resultado_mcqfra.jpg",
+        "label": "Referencia 001"
+      }
+    },
+    {
+      "pageNumber": 2,
+      "content": {
+        "type": "image",
+        "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778104683/plantilla_resultado_mcqfra.jpg",
+        "label": "Referencia 002"
+      }
+    },
+    {
+      "pageNumber": 3,
+      "content": {
+        "type": "image",
+        "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778104683/plantilla_resultado_mcqfra.jpg",
+        "label": "Referencia 003"
+      }
+    },
+    {
+      "pageNumber": 4,
+      "content": {
+        "type": "image",
+        "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778104683/plantilla_resultado_mcqfra.jpg",
+        "label": "Referencia 004"
+      }
+    },
+    {
+      "pageNumber": 5,
+      "content": {
+        "type": "image",
+        "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778104683/plantilla_resultado_mcqfra.jpg",
+        "label": "Referencia 005"
+      }
+    }
+  ]
+}

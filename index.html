@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo de Productos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1 id="catalog-title">Catálogo <em>de Productos</em></h1>
+  </header>
+
+  <div id="book-area">
+    <div id="loading-overlay">
+      <div class="dot-loader">
+        <span></span><span></span><span></span>
+      </div>
+      Cargando catálogo…
+    </div>
+    <!-- StPageFlip mounts here -->
+    <div id="book"></div>
+  </div>
+
+  <div id="page-label">—</div>
+
+  <div id="controls">
+    <button class="nav-btn" id="prev-btn" disabled title="Anterior (←)">&#8592;</button>
+    <span id="page-counter">— / —</span>
+    <button class="nav-btn" id="next-btn" disabled title="Siguiente (→)">&#8594;</button>
+  </div>
+
+  <footer>← → para navegar · Arrastra la esquina para girar páginas</footer>
+
+  <!-- ── Catalog data (edit here to update pages) ──────────────── -->
+  <script id="catalog-data" type="application/json">
+  {
+    "metadata": {
+      "version": "1.0",
+      "lastUpdated": "2024-05-20",
+      "title": "Catálogo de Productos"
+    },
+    "items": [
+      {
+        "pageNumber": 1,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170849/1_2026-05-07_16_15_40.890813_etvsyh.webp",
+          "label": "Referencia 001"
+        }
+      },
+      {
+        "pageNumber": 2,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170849/2_2026-05-07_16_15_41.638363_ftbatx.webp",
+          "label": "Referencia 002"
+        }
+      },
+      {
+        "pageNumber": 3,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170849/3_2026-05-07_16_15_42.033820_emlksf.webp",
+          "label": "Referencia 003"
+        }
+      },
+      {
+        "pageNumber": 4,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170849/4_2026-05-07_16_15_42.456576_ys9awy.webp",
+          "label": "Referencia 004"
+        }
+      },
+      {
+        "pageNumber": 5,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170849/5_2026-05-07_16_15_42.836858_gxpjud.webp",
+          "label": "Referencia 005"
+        }
+      },
+      {
+        "pageNumber": 6,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170850/6_2026-05-07_16_15_43.212990_rby4cl.webp",
+          "label": "Referencia 006"
+        }
+      },
+      {
+        "pageNumber": 7,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170850/7_2026-05-07_16_15_43.592381_hoeeht.webp",
+          "label": "Referencia 007"
+        }
+      },
+      {
+        "pageNumber": 8,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170850/8_2026-05-07_16_15_43.956292_i9awsl.webp",
+          "label": "Referencia 008"
+        }
+      },
+      {
+        "pageNumber": 9,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170850/9_2026-05-07_16_15_44.322041_zjwjdc.webp",
+          "label": "Referencia 009"
+        }
+      },
+      {
+        "pageNumber": 10,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170850/10_2026-05-07_16_15_44.665791_fgjnlu.webp",
+          "label": "Referencia 010"
+        }
+      },
+      {
+        "pageNumber": 11,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170850/11_2026-05-07_16_15_45.019186_y7d6t3.webp",
+          "label": "Referencia 011"
+        }
+      },
+      {
+        "pageNumber": 12,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170850/12_2026-05-07_16_15_45.362820_tp0eed.webp",
+          "label": "Referencia 012"
+        }
+      },
+      {
+        "pageNumber": 13,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170851/13_2026-05-07_16_15_45.704657_kvaa09.webp",
+          "label": "Referencia 013"
+        }
+      },
+      {
+        "pageNumber": 14,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170849/14_2026-05-07_16_15_46.144432_erhrdc.webp",
+          "label": "Referencia 014"
+        }
+      },
+      {
+        "pageNumber": 15,
+        "content": {
+          "type": "image",
+          "url": "https://res.cloudinary.com/dcvb1fw9x/image/upload/v1778170849/5_2026-05-07_16_15_42.836858_gxpjud.webp",
+          "label": "Referencia 005"
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- StPageFlip: canvas-based page-flip engine -->
+  <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+  <script src="catalog.js"></script>
+</body>
+</html>
